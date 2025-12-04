@@ -1,0 +1,14 @@
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\bin\Debug\net10.0\MoringaToolkit.exe
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\bin\Debug\net10.0\MoringaToolkit.deps.json
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\bin\Debug\net10.0\MoringaToolkit.runtimeconfig.json
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\bin\Debug\net10.0\MoringaToolkit.dll
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\bin\Debug\net10.0\MoringaToolkit.pdb
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\obj\Debug\net10.0\MoringaToolkit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\obj\Debug\net10.0\MoringaToolkit.AssemblyInfoInputs.cache
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\obj\Debug\net10.0\MoringaToolkit.AssemblyInfo.cs
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\obj\Debug\net10.0\MoringaToolkit.csproj.CoreCompileInputs.cache
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\obj\Debug\net10.0\MoringaToolkit.dll
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\obj\Debug\net10.0\refint\MoringaToolkit.dll
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\obj\Debug\net10.0\MoringaToolkit.pdb
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\obj\Debug\net10.0\MoringaToolkit.genruntimeconfig.cache
+C:\Users\sheil\Documents\Moringa-CSharp-Project\MoringaToolkit\obj\Debug\net10.0\ref\MoringaToolkit.dll
