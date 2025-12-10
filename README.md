@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+# Capstone-AI-Project
+Beginner-friendly C# programming toolkit built for the Moringa AI &amp; Software Engineering curriculum. Includes setup instructions, sample code, debugging steps, and AI prompt journal.
+>>>>>>> 3d62113f22a3f69c5d3e3a99001c4357b982d5e1
 # Prompt-Powered Kickstart: Beginner Toolkit for C#
 
 This toolkit guides beginners through installing .NET, running a C# console app, and learning through AI prompting.

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿using System;
 
 namespace MoringaToolkit
@@ -12,3 +13,19 @@ namespace MoringaToolkit
         }
     }
 }
+=======
+﻿using System;
+
+namespace MoringaToolkit
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, Moringa AI Toolkit!");
+            Console.WriteLine("Press any key to exit...");
+            Console.ReadKey();
+        }
+    }
+}
+>>>>>>> 3d62113f22a3f69c5d3e3a99001c4357b982d5e1
