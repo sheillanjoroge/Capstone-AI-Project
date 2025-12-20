@@ -1,6 +1,6 @@
 
 Creating a To-Do List Manager using Beginner-friendly C# programming toolkit installation &amp; Includes setup instructions, sample code, debugging steps, and AI prompt journal.
-# Prompt-Powered Kickstart: Installing Beginner Toolkit for C#
+# Creating a To-Do List Manager using Beginner-friendly C#
 
 This toolkit guides beginners through installing .NET, running a C# console app, and learning through AI prompting.
 MyToolkit/
