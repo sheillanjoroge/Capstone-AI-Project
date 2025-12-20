@@ -1,5 +1,5 @@
 
-Beginner-friendly C# programming toolkit built for the Moringa AI &amp; Software Engineering curriculum. Includes setup instructions, sample code, debugging steps, and AI prompt journal.
+Beginner-friendly C# programming toolkit installation &amp; Software Engineering curriculum. Includes setup instructions, sample code, debugging steps, and AI prompt journal.
 # Prompt-Powered Kickstart: Installing Beginner Toolkit for C#
 
 This toolkit guides beginners through installing .NET, running a C# console app, and learning through AI prompting.
@@ -36,7 +36,7 @@ Save `README.md`.
 
 ---
 
-## 8) Add AI Prompt Journal entries (examples)
+## 8) AI Prompt Journal entries (examples)
 Add the prompts you used while building. Save them inside `README.md` (as above) or in a separate `prompts.md`. Examples:
 
 - `How to install .NET SDK on Windows?`
