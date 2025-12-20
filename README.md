@@ -1,5 +1,5 @@
 
-Beginner-friendly C# programming toolkit installation &amp; Software Engineering curriculum. Includes setup instructions, sample code, debugging steps, and AI prompt journal.
+Creating a To-Do List Manager using Beginner-friendly C# programming toolkit installation &amp; Includes setup instructions, sample code, debugging steps, and AI prompt journal.
 # Prompt-Powered Kickstart: Installing Beginner Toolkit for C#
 
 This toolkit guides beginners through installing .NET, running a C# console app, and learning through AI prompting.
@@ -48,8 +48,8 @@ Explain C# to me like I’ve never coded before. Keep it simple and use everyday
 🚀 b. Debugging with Style
 Why is my C# console app not printing output? Show me likely mistakes and fixes presented as a detective mystery.
 
-🤖 c. Code + Storytelling
-Turn my Hello World program into a funny story narrated by the computer itself, but keep the code valid and runnable.
+🤖 c. Code + To-do-List
+Turn my Hello World program into a To-do =-List, list few duties for a student by the computer itself, but keep the code valid and runnable.
 
 - "Explain C# to me like I’ve never coded before…"
 - "Teach me what namespaces are using a house analogy…"
