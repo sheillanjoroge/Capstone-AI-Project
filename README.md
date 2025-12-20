@@ -1,9 +1,6 @@
-<<<<<<< HEAD
-=======
-# Capstone-AI-Project
+
 Beginner-friendly C# programming toolkit built for the Moringa AI &amp; Software Engineering curriculum. Includes setup instructions, sample code, debugging steps, and AI prompt journal.
->>>>>>> 3d62113f22a3f69c5d3e3a99001c4357b982d5e1
-# Prompt-Powered Kickstart: Beginner Toolkit for C#
+# Prompt-Powered Kickstart: Installing Beginner Toolkit for C#
 
 This toolkit guides beginners through installing .NET, running a C# console app, and learning through AI prompting.
 MyToolkit/
@@ -34,8 +31,6 @@ MyToolkit/
 3. Install Git: https://git-scm.com/
 4. Create project folder:
    ```powershell
-   mkdir Moringa-CSharp-Project
-   cd Moringa-CSharp-Project
    
 Save `README.md`.
 
@@ -56,36 +51,10 @@ Why is my C# console app not printing output? Show me likely mistakes and fixes 
 🤖 c. Code + Storytelling
 Turn my Hello World program into a funny story narrated by the computer itself, but keep the code valid and runnable.
 
-🧠 d. Concept Clarity
-Teach me what C# namespaces are using a real-world example, like organizing rooms in a house.
-
-👩🏽‍💻 e. Self-Reflection Prompt
-Help me reflect on today’s coding session with C#: what went well, what confused me, and how I can improve tomorrow.
-
-🎨 f. Formatting Assistance
-Rewrite my README with a modern developer tone, emojis, section icons, and GitHub-friendly formatting.
-
-🔍 g. Error Fixer
-I got this C# error: CS0103. Explain what it means, why it happens, and give me two ways to fix it.
-
-🧪 h. Experiment Prompt
-Give me three variations of a C# console output that display text in different styles (uppercase, colored, timed).
-
-📚 i. Learning Roadmap
-Create a 2-week beginner roadmap to learn C# and .NET, broken down by daily goals and mini-projects.
-
-🧩 j. Code Optimization Fun
-Rewrite my C# code to be cleaner and more efficient, but explain the changes like you are a helpful s
-
-## 🧠 AI Prompt Gallery
-Below are creative prompts used during development to assist learning, debugging, and understanding C# concepts:
-
 - "Explain C# to me like I’ve never coded before…"
 - "Teach me what namespaces are using a house analogy…"
 - "Fix this CS0103 error and explain the root cause…"
 
-
----
 
 ## 9) Build an executable (optional)
 To create a self-contained deployable:
