@@ -10,8 +10,8 @@ MyToolkit/
 ├─ README.md   ← documentation
 └─ .gitignore
 ## Title & Objective
-- Prompt-Powered Kickstart: Beginner Toolkit for C# Programming Language  
-- Objective: To help beginners install .NET and VS Code, scaffold a simple C# console app, run and debug it, and document the AI prompts used during learning.
+-Creating a To-Do List Manager using Beginner-friendly C# 
+- Objective: To help beginners install .NET and VS Code, scaffold a simple C# console app, create a to-do-list manager, run and debug it, and document the AI prompts used during learning.
 
 ## Quick Summary of the Technology
 - **What C# is:** C# is a modern, object-oriented programming language developed by Microsoft. It's strongly typed, used for building desktop apps, web APIs (with ASP.NET), game development (Unity), and more.
